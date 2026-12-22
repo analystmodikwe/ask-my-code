@@ -1,4 +1,6 @@
-# Ask My Code# Ask My Code
+# Ask My Code
+
+![Ask My Code chat page](docs/screenshot.png)
 
 Ask questions about your own projects and get answers with source files.
 
