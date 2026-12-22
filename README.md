@@ -1,8 +1,8 @@
 # Ask My Code
 
-![Ask My Code chat page](docs/screenshot.png)
-
 Ask questions about your own projects and get answers with source files.
+
+![Ask My Code chat page](docs/screenshot.png)
 
 ## Features
 - Semantic search over code using embeddings and pgvector
@@ -27,10 +27,6 @@ create table chunks (
   embedding vector(768) not null
 );
 ```
-## Screen shot
-
-![alt text](<Screenshot (1110).png>)
-
 
 ## Usage
 ```bash
